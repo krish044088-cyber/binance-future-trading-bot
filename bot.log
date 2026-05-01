@@ -1,0 +1,118 @@
+2026-05-01 22:29:19,182 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:29:19,182 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:29:19,182 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:29:19,182 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:29:19,184 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:29:19,184 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:29:19,184 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:29:19,184 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:29:20,180 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:29:20,180 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:29:20,180 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:29:20,180 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:30:55,193 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:30:55,193 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:30:55,193 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:30:55,193 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:30:55,193 - trading_bot - INFO - Placing LIMIT SELL order: BTCUSDT qty=0.001 price=70000.0
+2026-05-01 22:30:55,193 - trading_bot - INFO - Placing LIMIT SELL order: BTCUSDT qty=0.001 price=70000.0
+2026-05-01 22:30:55,193 - trading_bot - INFO - Placing LIMIT SELL order: BTCUSDT qty=0.001 price=70000.0
+2026-05-01 22:30:55,193 - trading_bot - INFO - Placing LIMIT SELL order: BTCUSDT qty=0.001 price=70000.0
+2026-05-01 22:30:56,099 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:30:56,099 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:30:56,099 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:30:56,099 - trading_bot - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-01 22:37:59,174 - trading_bot - ERROR - API Key or Secret missing in .env file
+2026-05-01 22:37:59,174 - trading_bot - ERROR - API Key or Secret missing in .env file
+2026-05-01 22:37:59,174 - trading_bot - ERROR - API Key or Secret missing in .env file
+2026-05-01 22:37:59,174 - trading_bot - ERROR - API Key or Secret missing in .env file
+2026-05-01 22:37:59,174 - trading_bot - ERROR - Validation Error: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env
+2026-05-01 22:37:59,174 - trading_bot - ERROR - Validation Error: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env
+2026-05-01 22:37:59,174 - trading_bot - ERROR - Validation Error: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env
+2026-05-01 22:37:59,174 - trading_bot - ERROR - Validation Error: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env
+2026-05-01 22:39:39,816 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:39:39,816 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:39:39,816 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:39:39,816 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 22:39:39,818 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:39:39,818 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:39:39,818 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:39:39,818 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 22:39:40,773 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 22:39:40,773 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 22:39:40,773 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 22:39:40,773 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 23:23:56,037 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:23:56,037 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:23:56,037 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:23:56,037 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:23:56,048 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:23:56,048 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:23:56,048 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:23:56,048 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:23:56,844 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 23:23:56,844 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 23:23:56,844 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 23:23:56,844 - trading_bot - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 23:29:47,662 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:29:47,662 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:29:47,662 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:29:47,662 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2026-05-01 23:29:47,668 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:29:47,668 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:29:47,668 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:29:47,668 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:29:48,501 - trading_bot - ERROR - Binance API Error: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-05-01 23:29:48,501 - trading_bot - ERROR - Binance API Error: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-05-01 23:29:48,501 - trading_bot - ERROR - Binance API Error: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-05-01 23:29:48,501 - trading_bot - ERROR - Binance API Error: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-05-01 23:50:46,164 - bot.orders - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-05-01 23:50:46,164 - bot.orders - INFO - Order successful: {'orderId': 7389765523, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '43521.80', 'side': 'BUY', 'type': 'MARKET', 'timeInForce': 'GTC', 'transactTime': 1714567890123}
